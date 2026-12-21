@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore uma amostra de metadados de publicações científicas de tecnologia.">
+<title>Busca Científica | PI II · UNIVESP</title>
+<link rel="stylesheet" href="{{url_for('static',filename='portal.css')}}">
+<script src="{{url_for('static',filename='portal.js')}}" defer></script>
+</head><body>
+<a class="skip" href="#resultados">Ir aos resultados</a>
+<header><div class="wrap"><span class="eyebrow">PORTFÓLIO ACADÊMICO · PJI240</span>
+<h1>Busca Científica</h1><p>Explore metadados bibliográficos de tecnologia publicados desde 2010.</p>
+<span class="pill">{{ fonte }}{% if coletado %} · {{ coletado }}{% endif %}</span></div></header>
+<main class="wrap">
+<section class="panel" aria-labelledby="busca-titulo"><h2 id="busca-titulo">Pesquisar no catálogo</h2>
+<form method="get" action="{{url_for('index')}}" id="filtros">
+<div class="campos">
+<label>Termo <input name="termo" maxlength="150" value="{{filtros.termo}}" placeholder="Título ou tema"></label>
+<label>Autor <input name="autor" maxlength="150" value="{{filtros.autor}}" placeholder="Nome ou sobrenome"></label>
+<label>Tema <input name="tema" maxlength="150" value="{{filtros.tema}}" placeholder="Ex.: machine learning"></label>
+<label>Ano inicial <input name="inicio" type="number" min="2010" max="2100" value="{{filtros.inicio}}"></label>
+<label>Ano final <input name="fim" type="number" min="2010" max="2100" value="{{filtros.fim}}"></label>
+</div><div class="actions"><button type="submit">Buscar</button><a href="/">Limpar filtros</a></div>
+<p class="help">Os filtros são combinados. Digite um fragmento do título, tema ou nome. A busca ignora acentos e maiúsculas.</p>
+</form></section>
+<section id="resultados" aria-labelledby="resultados-titulo" tabindex="-1">
+<h2 id="resultados-titulo">Resultados</h2>
+<p role="status" id="contagem">{{ total }} publicação(ões) no recorte selecionado.</p>
+{% if erro %}<p role="alert" class="alert">{{ erro }}</p>{% endif %}
+{% if not artigos and not erro %}<p class="panel">Nenhuma publicação nesta página. Ajuste ou limpe os filtros.</p>{% endif %}
+<ul class="cards">{% for a in artigos %}<li><article>
+<p class="eyebrow">{{ a.ano }} · {{ a.tema }}</p><h3><a href="https://doi.org/{{ a.doi|urlencode }}">{{ a.titulo }}</a></h3>
+<p>{{ a.autores or 'Autoria não informada' }}</p>
+<details><summary>DOI e proveniência</summary><p>{{ a.doi }}</p><ul>
+{% for p in a.proveniencia %}<li><a href="{{p.url}}">{{p.fonte}}</a> · {{p.data}}</li>{% endfor %}</ul></details>
+</article></li>{% endfor %}</ul>
+{% if pagina>1 or total>pagina*tamanho %}
+<nav aria-label="Paginação">
+{% if pagina>1 %}<a href="{{ url_for('index', termo=filtros.termo,autor=filtros.autor,tema=filtros.tema,inicio=filtros.inicio,fim=filtros.fim,pagina=pagina-1) }}#resultados">Anterior</a>{% endif %}
+<span>Página {{pagina}}</span>
+{% if total>pagina*tamanho %}<a href="{{ url_for('index', termo=filtros.termo,autor=filtros.autor,tema=filtros.tema,inicio=filtros.inicio,fim=filtros.fim,pagina=pagina+1) }}#resultados">Próxima</a>{% endif %}
+</nav>{% endif %}
+</section></main>
+<footer class="wrap">Projeto autoral e independente. Catálogo demonstrativo, sem acesso ao texto integral e sem vínculo com as fontes.</footer>
+</body></html>

@@ -1,0 +1,350 @@
+{
+  "natureza": "Metadados reais • amostra não exaustiva",
+  "data": "2026-12-21",
+  "consultas": [
+    {
+      "termo": "data engineering",
+      "resultados": 5
+    },
+    {
+      "termo": "database systems",
+      "resultados": 5
+    },
+    {
+      "termo": "machine learning",
+      "resultados": 5
+    }
+  ],
+  "descartes": 1,
+  "duplicatas": 0,
+  "erros_crossref": 0,
+  "artigos": [
+    {
+      "doi": "10.1016/j.dss.2021.113492",
+      "titulo": "Data engineering for fraud detection",
+      "ano": 2021,
+      "autores": [
+        "Bart Baesens",
+        "Sebastiaan Höppner",
+        "Tim Verdonck"
+      ],
+      "tema": "data engineering",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.dss.2021.113492",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W3118316820",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1109/access.2022.3162863",
+      "titulo": "Recent Advances in Data Engineering for Networking",
+      "ano": 2022,
+      "autores": [
+        "Engin Zeydan",
+        "Josep Mangues-Bafalluy"
+      ],
+      "tema": "data engineering",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1109%2Faccess.2022.3162863",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W4226048161",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1257/jel.20241351",
+      "titulo": "Data Engineering for Cognitive Economics",
+      "ano": 2025,
+      "autores": [
+        "Andrew Caplin"
+      ],
+      "tema": "data engineering",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1257%2Fjel.20241351",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W4408151268",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.36676/urr.v9.i4.1392",
+      "titulo": "Leveraging Data Engineering Techniques for Enhanced Business Intelligence",
+      "ano": 2022,
+      "autores": [
+        "Ravi Kiran Pagidi",
+        "Rajas Paresh Kshir-sagar",
+        "Phanindra Kumar Kankanampati",
+        "Er. Aman Shrivastav,",
+        "Prof. (Dr) Punit Goel",
+        "Om Goel"
+      ],
+      "tema": "data engineering",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.36676%2Furr.v9.i4.1392",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W4403035712",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.36676/j.sust.sol.v1.i4.43",
+      "titulo": "Evolution of Data Engineering in Modern Software Development",
+      "ano": 2024,
+      "autores": [
+        "Santhosh Bussa"
+      ],
+      "tema": "data engineering",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.36676%2Fj.sust.sol.v1.i4.43",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W4404900625",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.14778/2735508.2735509",
+      "titulo": "Coordination avoidance in database systems",
+      "ano": 2014,
+      "autores": [
+        "Peter Bailis",
+        "Alan Fekete",
+        "Michael J. Franklin",
+        "Ali Ghodsi",
+        "Joseph M. Hellerstein",
+        "Ion Stoica"
+      ],
+      "tema": "database systems",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.14778%2F2735508.2735509",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W2209943643",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.14778/1920841.1920855",
+      "titulo": "The case for determinism in database systems",
+      "ano": 2010,
+      "autores": [
+        "Alexander Thomson",
+        "Daniel J. Abadi"
+      ],
+      "tema": "database systems",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.14778%2F1920841.1920855",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W2133967560",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.14778/3384345.3384354",
+      "titulo": "Understanding and benchmarking the impact of GDPR on database systems",
+      "ano": 2020,
+      "autores": [
+        "Supreeth Shastri",
+        "Vinay Banakar",
+        "Melissa Wasserman",
+        "Arun Kumar",
+        "Vijay Chidambaram"
+      ],
+      "tema": "database systems",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.14778%2F3384345.3384354",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W2978817023",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.14778/3476311.3476380",
+      "titulo": "openGauss",
+      "ano": 2021,
+      "autores": [
+        "Guoliang Li",
+        "Xuanhe Zhou",
+        "Ji Sun",
+        "Xiang Yu",
+        "Yue Han",
+        "Lianyuan Jin",
+        "Wenbo Li",
+        "Tianqing Wang",
+        "Shifu Li"
+      ],
+      "tema": "database systems",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.14778%2F3476311.3476380",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W3196849431",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1145/3428279",
+      "titulo": "Finding bugs in database systems via query partitioning",
+      "ano": 2020,
+      "autores": [
+        "Manuel Rigger",
+        "Zhendong Su"
+      ],
+      "tema": "database systems",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1145%2F3428279",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W3106731144",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s12525-021-00475-2",
+      "titulo": "Machine learning and deep learning",
+      "ano": 2021,
+      "autores": [
+        "Christian Janiesch",
+        "Patrick Zschech",
+        "Kai Heinrich"
+      ],
+      "tema": "machine learning",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1007%2Fs12525-021-00475-2",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W3153990350",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1109/ms.2016.114",
+      "titulo": "Machine Learning",
+      "ano": 2016,
+      "autores": [
+        "Panos Louridas",
+        "Christof Ebert"
+      ],
+      "tema": "machine learning",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1109%2Fms.2016.114",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W4214495460",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.24187/ecostat.2018.505d.1970",
+      "titulo": "Econometrics and Machine Learning",
+      "ano": 2019,
+      "autores": [
+        "Arthur Charpentier",
+        "Emmanuel Flachaire",
+        "Antoine Ly"
+      ],
+      "tema": "machine learning",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.24187%2Fecostat.2018.505d.1970",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W2936610054",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/nphys4035",
+      "titulo": "Machine learning phases of matter",
+      "ano": 2017,
+      "autores": [
+        "Juan Carrasquilla",
+        "Roger G. Melko"
+      ],
+      "tema": "machine learning",
+      "proveniencia": [
+        {
+          "fonte": "Crossref",
+          "url": "https://api.crossref.org/works/10.1038%2Fnphys4035",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "OpenAlex",
+          "url": "https://openalex.org/W2337082154",
+          "data": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

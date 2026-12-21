@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="220" viewBox="0 0 1100 220" role="img" aria-label="Busca Científica">
+<defs><linearGradient id="bg"><stop stop-color="#10223b"/><stop offset="1" stop-color="#145b53"/></linearGradient></defs>
+<rect width="1100" height="220" rx="24" fill="url(#bg)"/><g fill="none" stroke="#95dccb" stroke-width="5"><circle cx="941" cy="93" r="35"/><path d="M966 119l38 38M880 68h-80m80 28h-60m70 28h-70"/></g>
+<g font-family="system-ui,sans-serif"><text x="58" y="59" font-size="19" letter-spacing="2" fill="#a8e7d9">PROJETO INTEGRADOR II · PJI240</text>
+<text x="53" y="128" font-size="58" font-weight="700" fill="white">Busca Científica</text>
+<text x="58" y="176" font-size="23" fill="#d5eeeb">Metadados abertos · Tecnologia desde 2010 · Catálogo educacional</text></g></svg>
